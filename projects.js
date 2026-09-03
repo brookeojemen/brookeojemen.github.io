@@ -27,8 +27,7 @@ window.PROJECTS = [
     github: "https://github.com/brookeojemen/Penguin-Data-Analysis",
     caseStudy: "project-details/penguins.html",
     image: "project-images/penguin-data-analysis.png",
-    imageAlt: "Scatter plots comparing Adelie, Chinstrap, and Gentoo penguin measurements",
-    metrics: ["344 observations", "3 species", "3 visual analyses"]
+    imageAlt: "Scatter plots comparing Adelie, Chinstrap, and Gentoo penguin measurements"
   },
   {
     id: "customer-behavior-analysis",
@@ -43,8 +42,7 @@ window.PROJECTS = [
     github: "https://github.com/brookeojemen/customer-behavior-analysis",
     caseStudy: "project-details/customer-behavior.html",
     image: "project-images/customer-behavior-analysis.png",
-    imageAlt: "Scatter plot of customer order frequency and total spending colored by four K-Means clusters",
-    metrics: ["396,769 transactions", "RFM features", "4 segments"]
+    imageAlt: "Scatter plot of customer order frequency and total spending colored by four K-Means clusters"
   },
   {
     id: "housing-price-prediction",
@@ -59,8 +57,7 @@ window.PROJECTS = [
     github: "https://github.com/brookeojemen/HousingPrediction",
     caseStudy: "project-details/housing.html",
     image: "",
-    imageAlt: "Housing Price Prediction regression project currently in progress",
-    metrics: ["1,460 rows", "81 columns", "Regression"]
+    imageAlt: "Housing Price Prediction regression project currently in progress"
   }  ,{
     id: "backend-project-coming-soon",
     title: "Backend Project — Coming Soon",
@@ -74,7 +71,6 @@ window.PROJECTS = [
     github: "",
     caseStudy: "",
     image: "",
-    imageAlt: "Planned Java backend development project",
-    metrics: ["Java", "Spring Boot", "REST API"]
+    imageAlt: "Planned Java backend development project"
   }
 ];
