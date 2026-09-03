@@ -12,7 +12,8 @@ window.PROJECTS = [
     github: "https://github.com/brookeojemen/iris-flower-classifications",
     caseStudy: "project-details/iris.html",
     image: "project-images/iris-flower-classification.png",
-    imageAlt: "Scatter plot comparing Iris flower measurements by species"
+    imageAlt: "Scatter plot comparing Iris flower measurements by species",
+    metrics: ""
   },
   {
     id: "penguin-data-analysis",
