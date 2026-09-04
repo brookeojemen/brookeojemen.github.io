@@ -29,7 +29,6 @@ function formatProjectDate(value) {
               <span class="status ${project.status === "Completed" ? "status--done" : "status--wip"}">${escapeHTML(project.status)}</span>
             </div>
             <p class="project-description">${escapeHTML(project.description)}</p>
-            <div class="metric-row">${project.metrics.map(metric => `<span>${escapeHTML(metric)}</span>`).join("")}</div>
             <div class="tag-row">${project.tags.map(tag => `<span class="tag">${escapeHTML(tag)}</span>`).join("")}</div>
             <div class="project-card__foot">
               <a class="button" href="${escapeHTML(project.caseStudy)}">View case study</a>
