@@ -5,6 +5,7 @@ window.PROJECTS = [
     question: "Can flower species be predicted from physical measurements?",
     description: "Built and evaluated Decision Tree and Logistic Regression classifiers using sepal and petal measurements from the Iris dataset.",
     finding: "Both models achieved 100% accuracy on the project test split, with petal measurements showing the clearest visual separation.",
+    section: "Data Science",
     category: "Machine Learning",
     tags: ["Python", "pandas", "scikit-learn", "Classification", "Matplotlib"],
     status: "Completed",
@@ -20,6 +21,7 @@ window.PROJECTS = [
     question: "How do physical measurements differ among Palmer penguin species?",
     description: "Cleaned and explored the Palmer Penguins dataset using descriptive statistics and visual comparisons of culmen length, flipper length, body mass, and island.",
     finding: "Gentoo penguins had the highest average flipper length and body mass, while Chinstrap penguins had greater average culmen length than Adelie penguins.",
+    section: "Data Science",
     category: "Data Analysis",
     tags: ["Python", "pandas", "Matplotlib", "EDA", "Data Cleaning"],
     status: "Completed",
@@ -35,6 +37,7 @@ window.PROJECTS = [
     question: "Can purchasing behavior identify meaningful customer groups?",
     description: "Analyzed online retail transactions, engineered Recency, Frequency, and Monetary features, and applied K-Means clustering to segment customers.",
     finding: "The final four-cluster solution produced interpretable groups ranging from low-activity customers to high-value loyal customers.",
+    section: "Data Science",
     category: "Machine Learning",
     tags: ["Python", "pandas", "scikit-learn", "RFM", "K-Means"],
     status: "Completed",
@@ -50,6 +53,7 @@ window.PROJECTS = [
     question: "Which property features are most useful for predicting sale price?",
     description: "Regression project in progress using the Ames housing training data. The current work includes initial dataset inspection and preparation for cleaning, exploration, feature processing, and model evaluation.",
     finding: "In progress: results and model metrics will be added after the regression workflow is completed.",
+    section: "Data Science",
     category: "Machine Learning",
     tags: ["Python", "pandas", "Regression", "Feature Engineering"],
     status: "In Progress",
@@ -58,19 +62,5 @@ window.PROJECTS = [
     caseStudy: "project-details/housing.html",
     image: "",
     imageAlt: "Housing Price Prediction regression project currently in progress"
-  }  ,{
-    id: "backend-project-coming-soon",
-    title: "Backend Project — Coming Soon",
-    question: "How can a well-structured backend API support a practical application?",
-    description: "Planned Java backend project focused on applying Spring Boot, Maven, REST API design, and database concepts in a complete application.",
-    finding: "Planned: implementation details and technical results will be added as development begins.",
-    category: "Backend",
-    tags: ["Java", "Spring Boot", "Maven", "REST API", "Planned"],
-    status: "Planned",
-    date: "2026-08",
-    github: "",
-    caseStudy: "",
-    image: "",
-    imageAlt: "Planned Java backend development project"
   }
 ];

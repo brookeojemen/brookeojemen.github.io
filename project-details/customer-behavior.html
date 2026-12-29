@@ -70,7 +70,7 @@
        Process
       </h2>
       <p>
-       The workflow cleans transaction records, calculates Recency, Frequency, and Monetary features, scales those features, selects a cluster solution, and interprets the resulting customer groups.
+       The workflow cleans transaction records, identifies the most popular item, calculates Recency, Frequency, and Monetary features, scales those features, selects a cluster solution, and interprets the resulting customer groups.
       </p>
      </section>
      <section>
@@ -78,7 +78,19 @@
        Results and interpretation
       </h2>
       <p>
-       The analysis produced four interpretable groups ranging from inactive customers to high-value loyal customers.
+       K-Means grouped customers into four segments based on how recently they purchased, how often they ordered, and how much they spent.
+      </p>
+      <p>
+       <strong>High-Value Loyal Customers:</strong> the most orders and the highest total spending, with recent purchases.
+      </p>
+      <p>
+       <strong>Frequent Customers:</strong> recent purchases, with a moderate number of orders and moderate spending.
+      </p>
+      <p>
+       <strong>Occasional Customers:</strong> fewer orders and lower spending, with moderately recent purchases.
+      </p>
+      <p>
+       <strong>Low-Activity Customers:</strong> few orders, low spending, and no recent purchases.
       </p>
      </section>
      <section>

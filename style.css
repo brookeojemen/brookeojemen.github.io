@@ -450,7 +450,7 @@ p { color: var(--muted); }
 }
 
 @media (max-width: 680px) {
-  .hero::before { right: -100px; top: 20px; }
+  .hero::before { right: 0; top: 20px; }
   .project-list-note { display: none; }
 }
 
@@ -676,6 +676,8 @@ p { color: var(--muted); }
 .experience-card h2 { margin-bottom: 9px; font-size: clamp(28px,4vw,42px); }
 .experience-company { margin: 0; color: var(--text); font-size: 19px; font-weight: 700; }
 .experience-location { margin: 4px 0 0; }
+.experience-list { max-width: 720px; margin: 18px 0 0; padding-left: 20px; color: var(--muted); }
+.experience-list li + li { margin-top: 8px; }
 .experience-date { padding-top: 5px; color: var(--muted); font-family: var(--mono); font-size: 13px; white-space: nowrap; }
 .education-card--resume p { margin: 3px 0; }
 .contact-actions { justify-content: center; }
@@ -895,3 +897,11 @@ body { background: var(--bg); color: var(--text); }
 .project-image-link,
 .case-study-hero-image { background: var(--surface); }
 ::selection { background: #2b3c68; color: #fff; }
+
+/* Projects page: Data Science and Backend sections */
+.project-controls[hidden], .filter-chip[hidden] { display: none; }
+.project-group + .project-group { margin-top: 64px; }
+.project-group__head { display: flex; justify-content: space-between; align-items: baseline; gap: 18px; margin-bottom: 20px; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
+.project-group__head h2 { margin: 0; font-size: 30px; }
+.project-card h3 { font-size: 27px; margin-bottom: 16px; }
+.project-card--case-study .project-card__visual { aspect-ratio: 16 / 10; }

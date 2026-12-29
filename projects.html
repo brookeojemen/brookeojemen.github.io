@@ -29,7 +29,7 @@
                 <a aria-current="page" href="projects.html">
                     Projects
                 </a>
-                <a href="Brooke Ojemen Resume 2026.pdf" rel="noopener" target="_blank">
+                <a href="resume.pdf" rel="noopener" target="_blank">
                     Resume
                 </a>
                 <a href="mailto:brooke.ojemen@gmail.com">
@@ -47,8 +47,7 @@
                 Projects
             </h1>
             <p>
-                Projects centered on data science and machine learning, with backend development work being added as I
-                expand my software engineering skills.
+                Projects centered on data science and machine learning.
             </p>
         </header>
         <section aria-label="Project filters" class="container project-controls">
@@ -56,14 +55,11 @@
                 <button class="filter-chip is-active" data-project-category="all" type="button">
                     All
                 </button>
-                <button class="filter-chip" data-project-category="Machine Learning" type="button">
-                    Machine Learning
-                </button>
-                <button class="filter-chip" data-project-category="Data Analysis" type="button">
-                    Data Analysis
+                <button class="filter-chip" data-project-category="Data Science" type="button">
+                    Data Science
                 </button>
                 <button class="filter-chip" data-project-category="Backend" type="button">
-                    Backend
+                    Backend Development
                 </button>
             </div>
         </section>
@@ -72,12 +68,28 @@
                 <span data-project-count="">
                     0 projects
                 </span>
-                <span class="project-list-note">
-                    clean → explore → model → explain
-                </span>
             </div>
-            <div class="project-grid" data-project-grid="">
-            </div>
+            <section class="project-group" data-project-section="Data Science">
+                <div class="project-group__head">
+                    <h2>
+                        Data Science
+                    </h2>
+                    <span class="project-list-note">
+                        clean → explore → model → explain
+                    </span>
+                </div>
+                <div class="project-grid" data-project-grid="">
+                </div>
+            </section>
+            <section class="project-group" data-project-section="Backend">
+                <div class="project-group__head">
+                    <h2>
+                        Backend Development
+                    </h2>
+                </div>
+                <div class="project-grid" data-project-grid="">
+                </div>
+            </section>
             <div class="empty-state" data-project-empty="" hidden="">
                 <h2>
                     No matching projects
