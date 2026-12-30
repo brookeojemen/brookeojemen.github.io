@@ -70,7 +70,10 @@
        Process
       </h2>
       <p>
-       The workflow cleans transaction records, identifies the most popular item, calculates Recency, Frequency, and Monetary features, scales those features, selects a cluster solution, and interprets the resulting customer groups.
+       SQL queries clean the transaction records and summarize top customers, best-selling products, average order value, and revenue by month and day of the week.
+      </p>
+      <p>
+       In Python, the workflow calculates Recency, Frequency, and Monetary features, scales those features, selects a cluster solution, and interprets the resulting customer groups. A Tableau dashboard presents revenue trends, top products, and top customers.
       </p>
      </section>
      <section>
@@ -78,19 +81,22 @@
        Results and interpretation
       </h2>
       <p>
-       K-Means grouped customers into four segments based on how recently they purchased, how often they ordered, and how much they spent.
+       K-Means grouped 4,338 customers into four segments based on how recently they purchased, how often they ordered, and how much they spent. The top two segments made up about 5% of customers but nearly half of total spending.
       </p>
       <p>
-       <strong>High-Value Loyal Customers:</strong> the most orders and the highest total spending, with recent purchases.
+       <strong>High-Value Loyal Customers:</strong> 13 customers with the most orders and highest spending, averaging 82 orders and about £126,600 each.
       </p>
       <p>
-       <strong>Frequent Customers:</strong> recent purchases, with a moderate number of orders and moderate spending.
+       <strong>Frequent Customers:</strong> 213 customers who purchased recently, averaging 22 orders and about £12,300 each.
       </p>
       <p>
-       <strong>Occasional Customers:</strong> fewer orders and lower spending, with moderately recent purchases.
+       <strong>Occasional Customers:</strong> 3,048 customers with moderately recent purchases, averaging 4 orders and about £1,330 each.
       </p>
       <p>
-       <strong>Low-Activity Customers:</strong> few orders, low spending, and no recent purchases.
+       <strong>Low-Activity Customers:</strong> 1,064 customers averaging 2 orders and about £475 each, with an average of 247 days since their last purchase.
+      </p>
+      <p>
+       The most frequently purchased product was the white hanging heart T-light holder.
       </p>
      </section>
      <section>
@@ -117,7 +123,7 @@
        Methods
       </dt>
       <dd>
-       Cleaning, RFM analysis, K-Means clustering
+       SQL, data cleaning, RFM analysis, K-Means clustering, Tableau
       </dd>
       <dt>
        Scale
