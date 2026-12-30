@@ -905,3 +905,8 @@ body { background: var(--bg); color: var(--text); }
 .project-group__head h2 { margin: 0; font-size: 30px; }
 .project-card h3 { font-size: 27px; margin-bottom: 16px; }
 .project-card--case-study .project-card__visual { aspect-ratio: 16 / 10; }
+
+/* Readable button text and uncropped charts */
+.button:not(.button--ghost) { color: #06251f; }
+.project-card__image, .case-study-hero-image { object-fit: contain; background: #fff; }
+@media (max-width: 760px) { .case-study-hero-image { aspect-ratio: 4 / 3; } }
